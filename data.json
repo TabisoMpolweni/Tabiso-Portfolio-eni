@@ -24,6 +24,15 @@
       "file": "documents/certificates/mxyrizxvu6aw-computer-hardware-basics-2026.pdf",
       "cover": "documents/covers/mxyrj5vwoz7g.jpg",
       "added": 1797947523439
+    },
+    {
+      "id": "mxyrmv43bht5",
+      "category": "certificates",
+      "title": "FNB App Academy 2025",
+      "details": "Completed the 32-credit FNB App Academy 2025 Certificate in Full Stack Development (IT Varsity, 16 July 2025), covering UX design, HTML/SDLC, GitHub, APIs, backend development, data analysis, AI, and app business strategy",
+      "file": "documents/certificates/mxyrmsgw6mlv-fnb-app-academy-2025.pdf",
+      "cover": "",
+      "added": 1797947693950
     }
   ],
   "projects": []
