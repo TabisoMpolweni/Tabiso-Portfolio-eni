@@ -15,6 +15,16 @@
     "github": ""
   },
   "cvId": "",
-  "docs": [],
+  "docs": [
+    {
+      "id": "mxyrj7kiscnm",
+      "category": "certificates",
+      "title": "Computer Hardware Basics 2026",
+      "details": "Completed the Cisco Networking Academy Computer Hardware Basics course (Dec 22, 2026), gaining skills in PC building and repair, hardware maintenance, laptops, mobile devices, and safety standards.",
+      "file": "documents/certificates/mxyrizxvu6aw-computer-hardware-basics-2026.pdf",
+      "cover": "documents/covers/mxyrj5vwoz7g.jpg",
+      "added": 1797947523439
+    }
+  ],
   "projects": []
 }
