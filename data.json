@@ -5,28 +5,34 @@
   "studies": {
     "qualification": "",
     "institution": "",
-    "current": "Final Year 2027"
+    "current": "ICT Final Year 2027"
   },
   "skills": [
-    "Full Stack & skilled in HTML/CSS",
-    "API and backend development",
-    "UX/UI design and Data analysis",
-    "Foundations in Computer Hardware Mainten",
+    "Full-Stack Development",
+    "HTML/CSS",
+    "API & Backend Development",
+    "UX/UI Design",
+    "Data Analysis",
+    "Computer Hardware Maintenance",
     "Networking",
-    "Ethical hacking"
+    "Ethical Hacking"
   ],
   "tools": [
     "GitHub",
     "GitHub Desktop",
     "Supabase",
     "Oracle APEX",
-    "Figma",
-    "Canva",
+    "Joomla",
     "Flutter",
     "Replit",
+    "Figma",
+    "Canva",
     "Kali Linux",
     "Oracle VirtualBox",
-    "Cisco Packet Tracer"
+    "and Cisco Packet Tracer",
+    "Microsoft Office (Word",
+    "Excel",
+    "PowerPoint)"
   ],
   "contact": {
     "address": "Kagiso, Krugersdorp, Gauteng",
